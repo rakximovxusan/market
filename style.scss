@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kumbh Sans"
+}
+
+.container {
+    max-width: 1200px;
+    padding: 0;
+    margin: auto;
+}
+
+
+body::selection{
+    background-color: rgb(0, 255, 242);
+    color: blue;
+}
+
+.header {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    .header-right {
+
+        display: flex;
+        align-items: center;
+        gap: 60px;
+
+        .parts {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            list-style: none;
+
+            li {
+                font-family: Kumbh Sans;
+                font-weight: 400;
+                font-size: 15px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color: #69707D;
+                cursor: pointer;
+            }
+        }
+    }
+
+    .header-left {
+        display: flex;
+        align-items: center;
+        gap: 46px;
+
+        img {
+            cursor: pointer;
+        }
+    }
+
+
+}
+
+
+.line {
+    margin-top: 35px;
+    border: 1px solid #E4E9F2;
+    border-radius: 50px;
+    margin-bottom: 90px;
+}
+
+.main {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+
+
+    .main-left {
+        width: fit-content;
+
+
+        article {
+            margin-top: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+
+            img {
+                cursor: pointer;
+            }
+
+
+            .firstimg {
+                width: 88px;
+                border-radius: 10px;
+                cursor: pointer;
+
+            }
+        }
+    }
+
+    .main-right {
+
+
+        .main-title {
+
+            h4 {
+                font-family: Kumbh Sans;
+                font-weight: 700;
+                font-size: 13px;
+                line-height: 100%;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                color: #FF7E1B;
+                margin-bottom: 25px;
+            }
+
+            h2 {
+                font-family: Kumbh Sans;
+                font-weight: 700;
+                font-size: 44px;
+                line-height: 48px;
+                letter-spacing: 0px;
+                color: #1D2026;
+                margin-bottom: 33px;
+            }
+
+            p {
+                font-family: Kumbh Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color: #69707D;
+                margin-bottom: 25px;
+            }
+        }
+
+        .main-center {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            margin-bottom: 30px;
+
+            h2 {
+                font-family: Kumbh Sans;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                color: #FF7E1B;
+                background-color: #fce3d0;
+                padding: 7px 15px;
+                border-radius: 5px;
+                width: fit-content;
+            }
+
+
+            article {
+                .cost {
+                    h5 {
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 28px;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: #1D2026;
+                    }
+
+                    span {
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        color: #FF7E1B;
+                        border: 1px solid transparent;
+                        border-radius: 8px;
+                        background-color: #fadcc5;
+                        padding: 3px 5px;
+                    }
+
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+                }
+
+                p {
+                    font-family: Kumbh Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 0px;
+                    text-decoration: line-through;
+                    color: #B6BCC8;
+                    font-style: inherit;
+                }
+
+
+            }
+        }
+
+        .main-end {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+
+            article {
+                display: flex;
+                align-items: center;
+                gap: 50px;
+                border: 1px solid transparent;
+                padding: 14px 20px;
+                background-color: #F6F8FD;
+                border-radius: 10px;
+
+                img {
+                    cursor: pointer;
+                }
+
+            }
+
+            .addbtn {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                padding: 14px 40px;
+                font-family: Kumbh Sans;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                color: white;
+                background-color: #FF7E1B;
+                border: 1px solid transparent;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+
+
+// .sneakcard {
+//     // position: absolute;  
+//     transform: scale(0.7);
+//     opacity: 0;
+//     transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+
+
+//     .sneak {
+//         width: 500px;
+//         position: relative;
+//         top: -500px;
+//         left: 400px;
+//         opacity: 1;
+
+//     }
+// }
+
+// .opacity {
+//     width: 100%;
+//     height: 100vh;
+//     background-color: black;
+//     position: absolute;
+//     top: 0;
+//     opacity: .6;
+// }
+
+
+// .activesneak {
+//     transform: scale(1);
+//     opacity: 1;
+//     z-index: 1000;
+// }
+
+
+.sneakcard {
+    // display: none;
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    transform: scale(0.7);
+    transition: all .3s linear;
+
+    .backbtn {
+        margin-bottom: 15px;
+        margin-left: 410px;
+        cursor: pointer;
+    }
+
+    article {
+
+        margin-top: 20px;
+        display: flex;
+        gap: 30px;
+
+        img {
+            cursor: pointer;
+        }
+
+        .image1 {
+            width: 88px;
+            height: 88px;
+            border-radius: 10px;
+        }
+    }
+}
+
+.activesneak {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    // background-color: rgba(0, 0, 0, 0.6);
+    /* faqat fon rangiga ta'sir qiladi */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 1;
+    transform: scale(1);
+    // transition: all .3s linear;
+
+
+    .sneak {
+        transform: scale(1.2);
+        transition: transform 0.3s ease;
+    }
+}
+
+.opacity {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    z-index: 0;
+    background-color: black;
+    opacity: .5;
+}
+
+
+.kozin {
+    width: fit-content;
+    position: absolute;
+    top: 115px;
+    right: 18%;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: scale(.7);
+    transition: all .3s linear;
+    box-shadow: 0px 0px 5px black;
+    z-index: 1000;
+
+    button {
+        font-family: Kumbh Sans;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0px;
+        color: white;
+        width: 100%;
+        padding: 15px 25px;
+        margin-top: 10px;
+        border: 1px solid transparent;
+        background-color: #FF7E1B;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    h1 {
+        font-family: Kumbh Sans;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0px;
+        color: black;
+        margin-bottom: 10px;
+    }
+
+    .shop {
+        display: flex;
+        margin-top: 20px;
+        align-items: center;
+        gap: 10px;
+
+        .itgimg{
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+        }
+
+        .rub {
+            cursor: pointer;
+        }
+
+        .artc {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            article {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+        }
+    }
+}
+
+.deactive{
+    opacity: 1;
+    transform: scale(1);
+    transition: all .3s linear;
+}
